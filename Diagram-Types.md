@@ -1,50 +1,501 @@
 # Diagram types
 
-Inkline has 44 visual types. Ask for one in plain language and the skill routes to it. This page is generated from `skills/inkline/references/catalog.json`, so it always matches the router.
+Inkline has 45 visual types. Ask for one in plain language and the skill routes to it, so you rarely need the type name. This page follows `skills/inkline/references/catalog.json`, the file the router reads. For thumbnails only, see the [Gallery](Gallery).
 
 | Type | Id | Use it when |
 |---|---|---|
-| [Architecture](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-architecture.md) | `architecture` | Components + connections in one system snapshot |
-| [Architecture delta](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-architecture-delta.md) | `architecture-delta` | Structural change between Before / After topologies, with a Changes ledger |
-| [IT current-state](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-it-state.md) | `it-state` | Legacy IT landscape by phase or department; the before picture |
-| [Flowchart](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-flowchart.md) | `flowchart` | Decision logic with branches |
-| [Sequence](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-sequence.md) | `sequence` | Time-ordered messages between actors |
-| [State machine](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-state.md) | `state` | States + transitions + guards |
-| [ER / data model](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-er.md) | `er` | Entities + fields + relationships (conceptual/logical) |
-| [Timeline](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-timeline.md) | `timeline` | Events positioned in time |
-| [Swimlane](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-swimlane.md) | `swimlane` | Cross-functional process with handoffs |
-| [Quadrant](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-quadrant.md) | `quadrant` | Two-axis positioning / prioritization |
-| [Radar / Spider](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-radar.md) | `radar` | Multiple entities scored across 3–5 quantitative criteria |
-| [Polar chart](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-polar.md) | `polar` | One series across cyclic categories; angle = category, radius = magnitude |
-| [Loop](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-loop.md) | `loop` | Reinforcing cycle; the last step feeds the first |
-| [Nested](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-nested.md) | `nested` | Hierarchy through containment / scope |
-| [Tree](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-tree.md) | `tree` | Parent → children relationships |
-| [Org chart](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-org-chart.md) | `org-chart` | Human/agent/team ownership, reporting, routing, escalation |
-| [Layer stack](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-layers.md) | `layers` | Stacked abstraction levels |
-| [Exploded axonometric](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-exploded.md) | `exploded` | Parts of one object pulled apart along one axis: teardown, assembly order |
-| [Axonometric plan](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-axonometric-plan.md) | `axonometric-plan` | One floor or site seen from above at an angle |
-| [Venn](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-venn.md) | `venn` | Overlap between sets |
-| [Pyramid / funnel](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-pyramid.md) | `pyramid` | Ranked hierarchy or conversion drop-off |
-| [Bar chart](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-bar.md) | `bar` | Quantitative comparison across categories |
-| [Waterfall](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-waterfall.md) | `waterfall` | A start total bridged to an end total by signed contributions |
-| [Treemap](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-treemap.md) | `treemap` | Part-of-whole where relative sizes are the story |
-| [Heatmap](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-heatmap.md) | `heatmap` | Cross-tabulated data; fill encodes value per cell |
-| [Line chart](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-line.md) | `line` | Trends over time; slopegraph, ridgeline, streamgraph, bump variants |
-| [Gantt](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-gantt.md) | `gantt` | Tasks and phases on a timeline |
-| [Scatter plot](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-scatter.md) | `scatter` | Correlation or distribution; bubble and beeswarm variants |
-| [High-Level](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-high-level.md) | `high-level` | End-to-end data stack on a container cluster |
-| [Process](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-process.md) | `process` | Multi-actor sequential process with data handoffs |
-| [Medallion](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-medallion.md) | `medallion` | Multi-tier data storage with quality levels and access policies |
-| [Data flow](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-data-flow.md) | `data-flow` | Role-scoped data flow: who does what at each pipeline step |
-| [DP integration](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-dp-integration.md) | `dp-integration` | Integration topology of a data platform — sources → core → consumers |
-| [DP security matrix](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-dp-security-matrix.md) | `dp-security-matrix` | Per-role / per-component access permissions matrix |
-| [Sankey](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-sankey.md) | `sankey` | A quantity splitting and merging across stages; band width = amount |
-| [Fishbone](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-fishbone.md) | `fishbone` | Causes of one observed effect, grouped by category |
-| [Wardley map](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-wardley.md) | `wardley` | Value chain against evolution — build, buy, what is moving |
-| [Kanban](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-kanban.md) | `kanban` | Work-in-progress by state, with WIP limits and blocked items |
-| [User journey](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-journey.md) | `journey` | What a person does across stages of an experience, and how it feels |
-| [Deployment](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-deployment.md) | `deployment` | Where software runs — zones, hosts, artifacts, replicas, ports |
-| [Dependency graph](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-dependency.md) | `dependency` | What depends on what, with fan-in and cycles |
-| [UML class](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-uml-class.md) | `uml-class` | Classes with operations, inheritance, composition |
-| [Story map](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-story-map.md) | `story-map` | Narrative backbone sliced into releases, with the cut line |
-| [Database schema](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-db-schema.md) | `db-schema` | Physical tables: SQL types, constraints, indexes, column-level FKs |
+| [Architecture](#architecture) | `architecture` | Components + connections in one system snapshot |
+| [Architecture delta](#architecture-delta) | `architecture-delta` | Structural change between Before / After topologies, with a Changes ledger |
+| [IT current-state](#it-current-state) | `it-state` | Legacy IT landscape by phase or department; the before picture |
+| [Flowchart](#flowchart) | `flowchart` | Decision logic with branches |
+| [Sequence](#sequence) | `sequence` | Time-ordered messages between actors |
+| [State machine](#state-machine) | `state` | States + transitions + guards |
+| [ER / data model](#er--data-model) | `er` | Entities + fields + relationships (conceptual/logical) |
+| [Timeline](#timeline) | `timeline` | Events positioned in time |
+| [Swimlane](#swimlane) | `swimlane` | Cross-functional process with handoffs |
+| [Quadrant](#quadrant) | `quadrant` | Two-axis positioning / prioritization |
+| [Radar / Spider](#radar--spider) | `radar` | Multiple entities scored across 3–5 quantitative criteria |
+| [Polar chart](#polar-chart) | `polar` | One series across cyclic categories; angle = category, radius = magnitude |
+| [Loop](#loop) | `loop` | Reinforcing cycle; the last step feeds the first |
+| [Nested](#nested) | `nested` | Hierarchy through containment / scope |
+| [Tree](#tree) | `tree` | Parent → children relationships |
+| [Org chart](#org-chart) | `org-chart` | Human/agent/team ownership, reporting, routing, escalation |
+| [Layer stack](#layer-stack) | `layers` | Stacked abstraction levels |
+| [Exploded axonometric](#exploded-axonometric) | `exploded` | Parts of one object pulled apart along one axis: teardown, assembly order |
+| [Axonometric plan](#axonometric-plan) | `axonometric-plan` | One floor or site seen from above at an angle |
+| [Venn](#venn) | `venn` | Overlap between sets |
+| [Pyramid / funnel](#pyramid--funnel) | `pyramid` | Ranked hierarchy or conversion drop-off |
+| [Bar chart](#bar-chart) | `bar` | Quantitative comparison across categories |
+| [Waterfall](#waterfall) | `waterfall` | A start total bridged to an end total by signed contributions |
+| [Treemap](#treemap) | `treemap` | Part-of-whole where relative sizes are the story |
+| [Heatmap](#heatmap) | `heatmap` | Cross-tabulated data; fill encodes value per cell |
+| [Line chart](#line-chart) | `line` | Trends over time; slopegraph, ridgeline, streamgraph, bump variants |
+| [Gantt](#gantt) | `gantt` | Tasks and phases on a timeline |
+| [Scatter plot](#scatter-plot) | `scatter` | Correlation or distribution; bubble and beeswarm variants |
+| [High-Level](#high-level) | `high-level` | End-to-end data stack on a container cluster |
+| [Process](#process) | `process` | Multi-actor sequential process with data handoffs |
+| [Medallion](#medallion) | `medallion` | Multi-tier data storage with quality levels and access policies |
+| [Data flow](#data-flow) | `data-flow` | Role-scoped data flow: who does what at each pipeline step |
+| [DP integration](#dp-integration) | `dp-integration` | Integration topology of a data platform — sources → core → consumers |
+| [DP security matrix](#dp-security-matrix) | `dp-security-matrix` | Per-role / per-component access permissions matrix |
+| [Sankey](#sankey) | `sankey` | A quantity splitting and merging across stages; band width = amount |
+| [Fishbone](#fishbone) | `fishbone` | Causes of one observed effect, grouped by category |
+| [Wardley map](#wardley-map) | `wardley` | Value chain against evolution — build, buy, what is moving |
+| [Kanban](#kanban) | `kanban` | Work-in-progress by state, with WIP limits and blocked items |
+| [User journey](#user-journey) | `journey` | What a person does across stages of an experience, and how it feels |
+| [Service blueprint](#service-blueprint) | `service-blueprint` | What the customer sees vs what staff and systems do behind it, stage by stage, split by a line of visibility |
+| [Deployment](#deployment) | `deployment` | Where software runs — zones, hosts, artifacts, replicas, ports |
+| [Dependency graph](#dependency-graph) | `dependency` | What depends on what, with fan-in and cycles |
+| [UML class](#uml-class) | `uml-class` | Classes with operations, inheritance, composition |
+| [Story map](#story-map) | `story-map` | Narrative backbone sliced into releases, with the cut line |
+| [Database schema](#database-schema) | `db-schema` | Physical tables: SQL types, constraints, indexes, column-level FKs |
+
+## Architecture
+
+`architecture`: Components + connections in one system snapshot.
+
+<img src="images/architecture.png" width="720" alt="Architecture example">
+
+Ask with words like *architecture*, *system overview*, *components*, *services*, *microservices*, *integration map*.
+
+Reference: [`type-architecture.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-architecture.md) · Example: [`example-architecture.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-architecture.html)
+
+## Architecture delta
+
+`architecture-delta`: Structural change between Before / After topologies, with a Changes ledger.
+
+<img src="images/architecture-delta.png" width="720" alt="Architecture delta example">
+
+Ask with words like *before and after*, *before/after*, *migration*, *re-architecture*, *service extraction*, *what changes*.
+
+Reference: [`type-architecture-delta.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-architecture-delta.md) · Example: [`example-architecture-delta.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-architecture-delta.html)
+
+## IT current-state
+
+`it-state`: Legacy IT landscape by phase or department; the before picture.
+
+<img src="images/it-state.png" width="720" alt="IT current-state example">
+
+Ask with words like *current state*, *as-is*, *legacy landscape*, *it landscape*, *department systems*, *modernization*.
+
+Reference: [`type-it-state.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-it-state.md) · Example: [`example-it-state.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-it-state.html)
+
+## Flowchart
+
+`flowchart`: Decision logic with branches.
+
+<img src="images/flowchart.png" width="720" alt="Flowchart example">
+
+Ask with words like *flowchart*, *flow chart*, *decision*, *if else*, *branching*, *algorithm*.
+
+Reference: [`type-flowchart.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-flowchart.md) · Example: [`example-flowchart.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-flowchart.html)
+
+## Sequence
+
+`sequence`: Time-ordered messages between actors.
+
+<img src="images/sequence.png" width="720" alt="Sequence example">
+
+Ask with words like *sequence*, *sequence diagram*, *request response*, *message flow*, *api calls*, *handshake*.
+
+Reference: [`type-sequence.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-sequence.md) · Example: [`example-sequence.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-sequence.html)
+
+## State machine
+
+`state`: States + transitions + guards.
+
+<img src="images/state.png" width="720" alt="State machine example">
+
+Ask with words like *state machine*, *states*, *transitions*, *status*, *statuses*, *fsm*.
+
+Reference: [`type-state.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-state.md) · Example: [`example-state.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-state.html)
+
+## ER / data model
+
+`er`: Entities + fields + relationships (conceptual/logical).
+
+<img src="images/er.png" width="720" alt="ER / data model example">
+
+Ask with words like *er diagram*, *entity relationship*, *data model*, *domain model*, *entities*, *relationships*.
+
+Reference: [`type-er.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-er.md) · Example: [`example-er.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-er.html)
+
+## Timeline
+
+`timeline`: Events positioned in time.
+
+<img src="images/timeline.png" width="720" alt="Timeline example">
+
+Ask with words like *timeline*, *history*, *milestones*, *release history*, *incident timeline*, *changelog*.
+
+Reference: [`type-timeline.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-timeline.md) · Example: [`example-timeline.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-timeline.html)
+
+## Swimlane
+
+`swimlane`: Cross-functional process with handoffs.
+
+<img src="images/swimlane.png" width="720" alt="Swimlane example">
+
+Ask with words like *swimlane*, *swim lane*, *handoff*, *cross-functional*, *raci*, *who does what*.
+
+Reference: [`type-swimlane.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-swimlane.md) · Example: [`example-swimlane.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-swimlane.html)
+
+## Quadrant
+
+`quadrant`: Two-axis positioning / prioritization.
+
+<img src="images/quadrant.png" width="720" alt="Quadrant example">
+
+Ask with words like *quadrant*, *2x2*, *matrix*, *impact effort*, *prioritization*, *positioning*.
+
+Reference: [`type-quadrant.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-quadrant.md) · Example: [`example-quadrant.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-quadrant.html)
+
+## Radar / Spider
+
+`radar`: Multiple entities scored across 3–5 quantitative criteria.
+
+<img src="images/radar.png" width="720" alt="Radar / Spider example">
+
+Ask with words like *radar*, *spider*, *spider chart*, *scorecard*, *compare vendors*, *skill profile*.
+
+Reference: [`type-radar.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-radar.md) · Example: [`example-radar.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-radar.html)
+
+## Polar chart
+
+`polar`: One series across cyclic categories; angle = category, radius = magnitude.
+
+<img src="images/polar.png" width="720" alt="Polar chart example">
+
+Ask with words like *polar*, *radial*, *rose chart*, *by hour of day*, *by month cyclic*, *radial lollipop*.
+
+Reference: [`type-polar.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-polar.md) · Example: [`example-polar.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-polar.html)
+
+## Loop
+
+`loop`: Reinforcing cycle; the last step feeds the first.
+
+<img src="images/loop.png" width="720" alt="Loop example">
+
+Ask with words like *loop*, *flywheel*, *feedback loop*, *cycle*, *virtuous cycle*, *operating loop*.
+
+Reference: [`type-loop.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-loop.md) · Example: [`example-loop.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-loop.html)
+
+## Nested
+
+`nested`: Hierarchy through containment / scope.
+
+<img src="images/nested.png" width="720" alt="Nested example">
+
+Ask with words like *nested*, *containment*, *scope*, *inside of*, *trust zones*, *boundaries*.
+
+Reference: [`type-nested.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-nested.md) · Example: [`example-nested.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-nested.html)
+
+## Tree
+
+`tree`: Parent → children relationships.
+
+<img src="images/tree.png" width="720" alt="Tree example">
+
+Ask with words like *tree*, *hierarchy*, *taxonomy*, *file tree*, *breakdown*, *decomposition*.
+
+Reference: [`type-tree.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-tree.md) · Example: [`example-tree.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-tree.html)
+
+## Org chart
+
+`org-chart`: Human/agent/team ownership, reporting, routing, escalation.
+
+<img src="images/org-chart.png" width="720" alt="Org chart example">
+
+Ask with words like *org chart*, *organization*, *reporting line*, *team structure*, *who reports*, *escalation*.
+
+Reference: [`type-org-chart.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-org-chart.md) · Example: [`example-org-chart.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-org-chart.html)
+
+## Layer stack
+
+`layers`: Stacked abstraction levels.
+
+<img src="images/layers.png" width="720" alt="Layer stack example">
+
+Ask with words like *layers*, *layer stack*, *stack*, *osi*, *tech stack*, *abstraction levels*.
+
+Reference: [`type-layers.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-layers.md) · Example: [`example-layers.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-layers.html)
+
+## Exploded axonometric
+
+`exploded`: Parts of one object pulled apart along one axis: teardown, assembly order.
+
+<img src="images/exploded.png" width="720" alt="Exploded axonometric example">
+
+Ask with words like *exploded*, *exploded view*, *teardown*, *assembly*, *parts of*, *unboxing*.
+
+Reference: [`type-exploded.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-exploded.md) · Example: [`example-exploded.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-exploded.html)
+
+## Axonometric plan
+
+`axonometric-plan`: One floor or site seen from above at an angle.
+
+<img src="images/axonometric-plan.png" width="720" alt="Axonometric plan example">
+
+Ask with words like *floor plan*, *site plan*, *isometric floor*, *layout of the plant*, *shop floor layout*, *campus*.
+
+Reference: [`type-axonometric-plan.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-axonometric-plan.md) · Example: [`example-axonometric-plan.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-axonometric-plan.html)
+
+## Venn
+
+`venn`: Overlap between sets.
+
+<img src="images/venn.png" width="720" alt="Venn example">
+
+Ask with words like *venn*, *overlap*, *intersection*, *sweet spot*, *common between*, *shared by*.
+
+Reference: [`type-venn.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-venn.md) · Example: [`example-venn.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-venn.html)
+
+## Pyramid / funnel
+
+`pyramid`: Ranked hierarchy or conversion drop-off.
+
+<img src="images/pyramid.png" width="720" alt="Pyramid / funnel example">
+
+Ask with words like *pyramid*, *funnel*, *conversion*, *drop-off*, *hierarchy of needs*, *maslow*.
+
+Reference: [`type-pyramid.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-pyramid.md) · Example: [`example-pyramid.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-pyramid.html)
+
+## Bar chart
+
+`bar`: Quantitative comparison across categories.
+
+<img src="images/bar.png" width="720" alt="Bar chart example">
+
+Ask with words like *bar chart*, *bar*, *column chart*, *compare counts*, *by category*, *dumbbell*.
+
+Reference: [`type-bar.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-bar.md) · Example: [`example-bar.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-bar.html)
+
+## Waterfall
+
+`waterfall`: A start total bridged to an end total by signed contributions.
+
+<img src="images/waterfall.png" width="720" alt="Waterfall example">
+
+Ask with words like *waterfall*, *bridge chart*, *budget bridge*, *variance bridge*, *from x to y total*, *headcount delta*.
+
+Reference: [`type-waterfall.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-waterfall.md) · Example: [`example-waterfall.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-waterfall.html)
+
+## Treemap
+
+`treemap`: Part-of-whole where relative sizes are the story.
+
+<img src="images/treemap.png" width="720" alt="Treemap example">
+
+Ask with words like *treemap*, *part of whole*, *share of*, *disk usage*, *bundle size*, *marimekko*.
+
+Reference: [`type-treemap.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-treemap.md) · Example: [`example-treemap.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-treemap.html)
+
+## Heatmap
+
+`heatmap`: Cross-tabulated data; fill encodes value per cell.
+
+<img src="images/heatmap.png" width="720" alt="Heatmap example">
+
+Ask with words like *heatmap*, *heat map*, *matrix of values*, *cross tab*, *calendar heatmap*, *by day and hour*.
+
+Reference: [`type-heatmap.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-heatmap.md) · Example: [`example-heatmap.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-heatmap.html)
+
+## Line chart
+
+`line`: Trends over time; slopegraph, ridgeline, streamgraph, bump variants.
+
+<img src="images/line.png" width="720" alt="Line chart example">
+
+Ask with words like *line chart*, *trend*, *time series*, *slopegraph*, *ridgeline*, *streamgraph*.
+
+Reference: [`type-line.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-line.md) · Example: [`example-line.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-line.html)
+
+## Gantt
+
+`gantt`: Tasks and phases on a timeline.
+
+<img src="images/gantt.png" width="720" alt="Gantt example">
+
+Ask with words like *gantt*, *roadmap*, *project plan*, *schedule*, *phases and tasks*, *q1 q2*.
+
+Reference: [`type-gantt.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-gantt.md) · Example: [`example-gantt.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-gantt.html)
+
+## Scatter plot
+
+`scatter`: Correlation or distribution; bubble and beeswarm variants.
+
+<img src="images/scatter.png" width="720" alt="Scatter plot example">
+
+Ask with words like *scatter*, *correlation*, *distribution*, *bubble chart*, *beeswarm*, *x vs y*.
+
+Reference: [`type-scatter.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-scatter.md) · Example: [`example-scatter.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-scatter.html)
+
+## High-Level
+
+`high-level`: End-to-end data stack on a container cluster.
+
+<img src="images/high-level.png" width="720" alt="High-Level example">
+
+Ask with words like *data stack*, *data platform overview*, *ingestion storage query*, *kubernetes data stack*, *lakehouse overview*, *analytics stack*.
+
+Reference: [`type-high-level.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-high-level.md) · Example: [`example-high-level.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-high-level.html)
+
+## Process
+
+`process`: Multi-actor sequential process with data handoffs.
+
+<img src="images/process.png" width="720" alt="Process example">
+
+Ask with words like *process*, *business process*, *workflow*, *procedure*, *steps*, *approval process*.
+
+Reference: [`type-process.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-process.md) · Example: [`example-process.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-process.html)
+
+## Medallion
+
+`medallion`: Multi-tier data storage with quality levels and access policies.
+
+<img src="images/medallion.png" width="720" alt="Medallion example">
+
+Ask with words like *medallion*, *bronze silver gold*, *data tiers*, *raw curated*, *lakehouse layers*, *data quality tiers*.
+
+Reference: [`type-medallion.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-medallion.md) · Example: [`example-medallion.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-medallion.html)
+
+## Data flow
+
+`data-flow`: Role-scoped data flow: who does what at each pipeline step.
+
+<img src="images/data-flow.png" width="720" alt="Data flow example">
+
+Ask with words like *data flow*, *pipeline*, *etl*, *elt*, *ingestion*, *transform*.
+
+Reference: [`type-data-flow.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-data-flow.md) · Example: [`example-data-flow.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-data-flow.html)
+
+## DP integration
+
+`dp-integration`: Integration topology of a data platform — sources → core → consumers.
+
+<img src="images/dp-integration.png" width="720" alt="DP integration example">
+
+Ask with words like *data platform integration*, *source systems*, *consumers*, *integration topology*, *sources and sinks*, *connectors*.
+
+Reference: [`type-dp-integration.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-dp-integration.md) · Example: [`example-dp-integration.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-dp-integration.html)
+
+## DP security matrix
+
+`dp-security-matrix`: Per-role / per-component access permissions matrix.
+
+<img src="images/dp-security-matrix.png" width="720" alt="DP security matrix example">
+
+Ask with words like *permissions*, *access matrix*, *rbac*, *who can access*, *role permissions*, *security matrix*.
+
+Reference: [`type-dp-security-matrix.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-dp-security-matrix.md) · Example: [`example-dp-security-matrix.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-dp-security-matrix.html)
+
+## Sankey
+
+`sankey`: A quantity splitting and merging across stages; band width = amount.
+
+<img src="images/sankey.png" width="720" alt="Sankey example">
+
+Ask with words like *sankey*, *flow of money*, *energy flow*, *where does it go*, *split and merge*, *budget allocation flow*.
+
+Reference: [`type-sankey.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-sankey.md) · Example: [`example-sankey.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-sankey.html)
+
+## Fishbone
+
+`fishbone`: Causes of one observed effect, grouped by category.
+
+<img src="images/fishbone.png" width="720" alt="Fishbone example">
+
+Ask with words like *fishbone*, *ishikawa*, *root cause*, *rca*, *causes of*, *why did it fail*.
+
+Reference: [`type-fishbone.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-fishbone.md) · Example: [`example-fishbone.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-fishbone.html)
+
+## Wardley map
+
+`wardley`: Value chain against evolution — build, buy, what is moving.
+
+<img src="images/wardley.png" width="720" alt="Wardley map example">
+
+Ask with words like *wardley*, *value chain*, *evolution*, *build vs buy*, *commodity*, *strategy map*.
+
+Reference: [`type-wardley.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-wardley.md) · Example: [`example-wardley.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-wardley.html)
+
+## Kanban
+
+`kanban`: Work-in-progress by state, with WIP limits and blocked items.
+
+<img src="images/kanban.png" width="720" alt="Kanban example">
+
+Ask with words like *kanban*, *board*, *wip*, *work in progress*, *todo doing done*, *blocked items*.
+
+Reference: [`type-kanban.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-kanban.md) · Example: [`example-kanban.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-kanban.html)
+
+## User journey
+
+`journey`: What a person does across stages of an experience, and how it feels.
+
+<img src="images/journey.png" width="720" alt="User journey example">
+
+Ask with words like *user journey*, *customer journey*, *journey map*, *experience map*, *pain points*, *touchpoints*.
+
+Reference: [`type-journey.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-journey.md) · Example: [`example-journey.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-journey.html)
+
+## Service blueprint
+
+`service-blueprint`: What the customer sees vs what staff and systems do behind it, stage by stage, split by a line of visibility.
+
+<img src="images/service-blueprint.png" width="720" alt="Service blueprint example">
+
+Ask with words like *service blueprint*, *frontstage*, *backstage*, *line of visibility*, *onstage*, *offstage*.
+
+Reference: [`type-service-blueprint.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-service-blueprint.md) · Example: [`example-service-blueprint.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-service-blueprint.html)
+
+## Deployment
+
+`deployment`: Where software runs — zones, hosts, artifacts, replicas, ports.
+
+<img src="images/deployment.png" width="720" alt="Deployment example">
+
+Ask with words like *deployment*, *where it runs*, *hosts*, *servers*, *pods*, *kubernetes*.
+
+Reference: [`type-deployment.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-deployment.md) · Example: [`example-deployment.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-deployment.html)
+
+## Dependency graph
+
+`dependency`: What depends on what, with fan-in and cycles.
+
+<img src="images/dependency.png" width="720" alt="Dependency graph example">
+
+Ask with words like *dependency*, *dependencies*, *dependency graph*, *depends on*, *imports*, *package graph*.
+
+Reference: [`type-dependency.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-dependency.md) · Example: [`example-dependency.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-dependency.html)
+
+## UML class
+
+`uml-class`: Classes with operations, inheritance, composition.
+
+<img src="images/uml-class.png" width="720" alt="UML class example">
+
+Ask with words like *uml*, *class diagram*, *classes*, *inheritance*, *interfaces*, *composition*.
+
+Reference: [`type-uml-class.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-uml-class.md) · Example: [`example-uml-class.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-uml-class.html)
+
+## Story map
+
+`story-map`: Narrative backbone sliced into releases, with the cut line.
+
+<img src="images/story-map.png" width="720" alt="Story map example">
+
+Ask with words like *story map*, *user story map*, *mvp slice*, *release slices*, *backbone*, *walking skeleton*.
+
+Reference: [`type-story-map.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-story-map.md) · Example: [`example-story-map.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-story-map.html)
+
+## Database schema
+
+`db-schema`: Physical tables: SQL types, constraints, indexes, column-level FKs.
+
+<img src="images/db-schema.png" width="720" alt="Database schema example">
+
+Ask with words like *database schema*, *db schema*, *tables*, *sql schema*, *columns*, *foreign keys*.
+
+Reference: [`type-db-schema.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-db-schema.md) · Example: [`example-db-schema.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-db-schema.html)

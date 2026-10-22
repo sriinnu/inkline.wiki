@@ -2,9 +2,12 @@
 
 - [Home](Home)
 - [Install](Install)
+- [Gallery](Gallery)
 - [Diagram types](Diagram-Types)
 - [Semantic patterns](Semantic-Patterns)
 - [Export and import](Export-and-Import)
+- [Creators and social](Creators-and-Social)
+- [Accessibility](Accessibility)
 - [Brand profiles](Brand-Profiles)
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)

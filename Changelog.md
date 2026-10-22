@@ -1,3 +1,11 @@
 # Changelog
 
-The full history is in [`CHANGELOG.md`](https://github.com/sriinnu/inkline/blob/main/CHANGELOG.md). It follows Keep a Changelog and Semantic Versioning.
+The full history is in [`CHANGELOG.md`](https://github.com/sriinnu/inkline/blob/main/CHANGELOG.md). It follows Keep a Changelog and Semantic Versioning. Every release has a signed tag and a [GitHub release](https://github.com/sriinnu/inkline/releases).
+
+| Version | Date | Highlights |
+|---|---|---|
+| **1.4.0** | 2026-10-22 | Five semantic patterns (threat model, now / next / later roadmap, OKR / KPI tree, RACI, PRISMA / CONSORT study flow); social and video presets; carousel export; generated alt text |
+| **1.3.0** | 2026-10-22 | Service blueprint (type 45); importers for infrastructure, schemas, CI, API specs, PlantUML, DOT, Structurizr, BPMN, tldraw and Visio; 12 more Mermaid grammars; `/inkline:diff`; Mermaid, draw.io, PDF and PowerPoint export; doc-site embeds; Kiro, Qwen and Cline in the installer |
+| **1.2.0** | 2026-10-13 | Mermaid gantt, class and quadrant; one installer for every agent; one check runner; SVG export fixes |
+| **1.1.0** | 2026-10-12 | Type router, drawing helper, `/inkline:from-repo`, industrial pack |
+| **1.0.0** | 2026-10-12 | First release: 44 types, PNG/SVG export, draw.io, Mermaid and Excalidraw import |
