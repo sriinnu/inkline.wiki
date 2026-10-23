@@ -45,6 +45,16 @@ python3 scripts/install.py install agents
 
 Without Python, the `skills` CLI installs the skill folder: `npx skills add sriinnu/inkline -g -s inkline`. Import and export still need Python 3.10+.
 
+## claude.ai (chat and Cowork)
+
+claude.ai cannot install from GitHub, so upload the skill as a zip:
+
+1. From a clone, run `python scripts/package-skill.py`. It writes `dist/inkline-skill.zip` (under the 200-file upload limit).
+2. In claude.ai, open **Settings → Capabilities → Skills** and upload the zip as a new skill. One upload covers chat and Cowork.
+3. Start a new chat and ask for a diagram. There are no slash commands, and exports that need Playwright (PNG, PDF, carousel) do not run there.
+
+**To update:** `git pull`, rebuild the zip, then remove the old **inkline** skill and upload the new zip.
+
 ## After installing
 
 - **Claude Code:** `claude plugin list` should show `inkline@inkline` as enabled. Start a **new session** before running any command.
@@ -60,5 +70,6 @@ Without Python, the `skills` CLI installs the skill folder: `npx skills add srii
 | Pi | `pi update git:github.com/sriinnu/inkline` |
 | OpenChamber / OpenCode | `git pull` in the clone, then rerun `python scripts/install-skill.py opencode` (not needed with `--link`) |
 | ribhu | `git pull`, rerun `python scripts/install-skill.py ribhu`, then `/skills allow inkline` |
+| claude.ai | `git pull`, `python scripts/package-skill.py`, then remove **inkline** and upload the new zip in **Settings → Capabilities → Skills** |
 
 Start a new agent session after any update.
