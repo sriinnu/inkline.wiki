@@ -4,6 +4,7 @@ The full history is in [`CHANGELOG.md`](https://github.com/sriinnu/inkline/blob/
 
 | Version | Date | Highlights |
 |---|---|---|
+| **1.5.0** | 2026-10-25 | Section (type 46): one path cut open like an architectural section, to scale, with an optional blueprint lens; alt text skips unnamed shapes, self-loops and layout lines |
 | **1.4.0** | 2026-10-22 | Five semantic patterns (threat model, now / next / later roadmap, OKR / KPI tree, RACI, PRISMA / CONSORT study flow); social and video presets; carousel export; generated alt text |
 | **1.3.0** | 2026-10-22 | Service blueprint (type 45); importers for infrastructure, schemas, CI, API specs, PlantUML, DOT, Structurizr, BPMN, tldraw and Visio; 12 more Mermaid grammars; `/inkline:diff`; Mermaid, draw.io, PDF and PowerPoint export; doc-site embeds; Kiro, Qwen and Cline in the installer |
 | **1.2.0** | 2026-10-13 | Mermaid gantt, class and quadrant; one installer for every agent; one check runner; SVG export fixes |

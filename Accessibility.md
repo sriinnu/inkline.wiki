@@ -14,7 +14,7 @@ It reads an Inkline `.html` or an exported `.svg` and gives:
 
 - **Alt:** at most 125 characters, cut at a word, never "diagram of a diagram".
 - **Description:** the diagram's `<desc>`.
-- **Long text:** groups, nodes and `A → B (label)` connections, or numbered messages for a sequence diagram, capped at 40 lines with a `+N more` note. Charts get no long text; describe the data in prose instead.
+- **Long text:** groups, nodes and `A → B (label)` connections, or numbered messages for a sequence diagram, capped at 40 lines with a `+N more` note. Unlabelled shapes, unlabelled self-loops, repeated lines and unlabelled plain lines in a plan, blueprint, map or section are left out. Charts, and drawings with nothing named left, get no long text; describe the data in prose instead.
 
 For example, the architecture diagram on the [Diagram types](Diagram-Types#architecture) page gives:
 

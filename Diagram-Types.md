@@ -1,6 +1,6 @@
 # Diagram types
 
-Inkline has 45 visual types. Ask for one in plain language and the skill routes to it, so you rarely need the type name. This page follows `skills/inkline/references/catalog.json`, the file the router reads. For thumbnails only, see the [Gallery](Gallery).
+Inkline has 46 visual types. Ask for one in plain language and the skill routes to it, so you rarely need the type name. This page follows `skills/inkline/references/catalog.json`, the file the router reads. For thumbnails only, see the [Gallery](Gallery).
 
 | Type | Id | Use it when |
 |---|---|---|
@@ -44,6 +44,7 @@ Inkline has 45 visual types. Ask for one in plain language and the skill routes 
 | [Kanban](#kanban) | `kanban` | Work-in-progress by state, with WIP limits and blocked items |
 | [User journey](#user-journey) | `journey` | What a person does across stages of an experience, and how it feels |
 | [Service blueprint](#service-blueprint) | `service-blueprint` | What the customer sees vs what staff and systems do behind it, stage by stage, split by a line of visibility |
+| [Section](#section) | `section` | One path cut open like a building section, to scale: a datum line, storeys above and below it sized by a measured value, parallel rooms sharing a floor |
 | [Deployment](#deployment) | `deployment` | Where software runs — zones, hosts, artifacts, replicas, ports |
 | [Dependency graph](#dependency-graph) | `dependency` | What depends on what, with fan-in and cycles |
 | [UML class](#uml-class) | `uml-class` | Classes with operations, inheritance, composition |
@@ -449,6 +450,16 @@ Reference: [`type-journey.md`](https://github.com/sriinnu/inkline/blob/main/skil
 Ask with words like *service blueprint*, *frontstage*, *backstage*, *line of visibility*, *onstage*, *offstage*.
 
 Reference: [`type-service-blueprint.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-service-blueprint.md) · Example: [`example-service-blueprint.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-service-blueprint.html)
+
+## Section
+
+`section`: One path cut open like a building section, to scale: a datum line, storeys above and below it sized by a measured value, parallel rooms sharing a floor.
+
+<img src="images/section.png" width="720" alt="Section example">
+
+Ask with words like *section*, *architectural section*, *cross section*, *cross-section*, *cut in section*, *latency budget*.
+
+Reference: [`type-section.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-section.md) · Example: [`example-section.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-section.html)
 
 ## Deployment
 
