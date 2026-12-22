@@ -32,7 +32,7 @@ Redraw docs/flow.mmd as an Inkline diagram.
 
 ## Source of truth
 
-The wiki describes Inkline 1.5.0 plus the unreleased work on `main`. When it and the repo disagree, the repo wins:
+The wiki describes Inkline 1.6.0. When it and the repo disagree, the repo wins:
 
 - Getting started guide: `docs/getting-started.md`
 - Changelog: `CHANGELOG.md`

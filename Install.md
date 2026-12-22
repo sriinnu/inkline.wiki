@@ -2,24 +2,30 @@
 
 ## One command for every agent
 
-From a clone of the repo:
+```bash
+curl -fsSL https://raw.githubusercontent.com/sriinnu/inkline/main/scripts/install.py | python3 - install
+```
+
+On Windows PowerShell:
+
+```powershell
+irm https://raw.githubusercontent.com/sriinnu/inkline/main/scripts/install.py | python - install
+```
+
+From a clone, `scripts/install.py` takes the same words:
 
 ```bash
 python3 scripts/install.py                 # status: which agents you have, where Inkline is installed
 python3 scripts/install.py install         # install into every agent it finds
-python3 scripts/install.py install codex ribhu
+python3 scripts/install.py install claude agents
 python3 scripts/install.py update          # update everywhere Inkline is installed
 python3 scripts/install.py uninstall pi
 python3 scripts/install.py install --dry-run
 ```
 
-Without a clone:
+An agent that is only an editor extension, such as Cline, is not found automatically: name it, `install cline`.
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/sriinnu/inkline/main/scripts/install.py | python3 - install
-```
-
-It installs each agent through that agent's own route, listed below, so later updates work the normal way. The shared `~/.agents/skills` folder is installed when one of the agents that reads it is found, and skipped when Codex, Pi or OpenCode already has Inkline, because they read it too and would load it twice (`--force` overrides). For ribhu, run `/skills allow inkline` inside ribhu afterwards.
+It installs each agent through that agent's own route, listed below, so later updates work the normal way. The shared `~/.agents/skills` folder is installed when one of the agents that reads it is found, and it then serves Codex, OpenCode and Qwen Code too. It is skipped when Codex, Pi or OpenCode already has Inkline, because they would load it twice (`--force` overrides). For ribhu, run `/skills allow inkline` inside ribhu afterwards.
 
 ## Per-agent routes
 
@@ -37,13 +43,17 @@ Install through one route per agent. Mixing routes makes the agent see the skill
 
 ## Agents that share one folder
 
-Gemini CLI, GitHub Copilot, Cursor, Windsurf, Roo, Kilo, Factory Droid, Goose, Zed, Junie, Augment and Amp, plus Codex, OpenCode and Pi, all read `~/.agents/skills`. One install there covers all of them:
+Gemini CLI, GitHub Copilot, Cursor, Windsurf, Roo, Kilo, Factory Droid, Goose, Zed, Junie, Augment and Amp, plus Codex, OpenCode, Pi and Qwen Code, all read `~/.agents/skills`. One install there covers all of them:
 
 ```bash
 python3 scripts/install.py install agents
 ```
 
 Without Python, the `skills` CLI installs the skill folder: `npx skills add sriinnu/inkline -g -s inkline`. Import and export still need Python 3.10+.
+
+## Any other agent, or one project
+
+Inkline is a plain folder with a `SKILL.md`. Copy `skills/inkline` into the agent's own skills folder, or into `.agents/skills/` of one repository. If the agent only has a rules file such as `AGENTS.md`, add a line that tells it to read `SKILL.md` when you ask for a diagram. Steps: [any other agent](https://github.com/sriinnu/inkline/blob/main/docs/getting-started.md#any-other-agent), [one project only](https://github.com/sriinnu/inkline/blob/main/docs/getting-started.md#one-project-only).
 
 ## claude.ai (chat and Cowork)
 
@@ -69,6 +79,7 @@ claude.ai cannot install from GitHub, so upload the skill as a zip:
 | Codex | `codex plugin marketplace upgrade inkline` |
 | Pi | `pi update git:github.com/sriinnu/inkline` |
 | OpenChamber / OpenCode | `git pull` in the clone, then rerun `python scripts/install-skill.py opencode` (not needed with `--link`) |
+| Kiro, Qwen Code, Cline, shared folder | `python3 scripts/install.py update` |
 | ribhu | `git pull`, rerun `python scripts/install-skill.py ribhu`, then `/skills allow inkline` |
 | claude.ai | `git pull`, `python scripts/package-skill.py`, then remove **inkline** and upload the new zip in **Settings → Capabilities → Skills** |
 
