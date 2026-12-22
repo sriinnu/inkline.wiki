@@ -20,8 +20,8 @@ Redraw docs/flow.mmd as an Inkline diagram.
 
 - [Install](Install): set up Inkline for your agent with one command.
 - [Gallery](Gallery): an example of every type, light and dark.
-- [Diagram types](Diagram-Types): all 46 visual types, when to use each, with images.
-- [Semantic patterns](Semantic-Patterns): 19 patterns such as threat models, roadmaps, RACI and PRISMA flows.
+- [Diagram types](Diagram-Types): all 58 visual types, when to use each, with images.
+- [Semantic patterns](Semantic-Patterns): 35 patterns such as threat models, roadmaps, agent permissions and safety cases.
 - [Export and import](Export-and-Import): export formats, 13 importers, and diagram diffs.
 - [Creators and social](Creators-and-Social): social and video presets, carousels.
 - [Accessibility](Accessibility): generated alt text and text equivalents.
@@ -32,7 +32,7 @@ Redraw docs/flow.mmd as an Inkline diagram.
 
 ## Source of truth
 
-The wiki describes Inkline 1.5.0. When it and the repo disagree, the repo wins:
+The wiki describes Inkline 1.5.0 plus the unreleased work on `main`. When it and the repo disagree, the repo wins:
 
 - Getting started guide: `docs/getting-started.md`
 - Changelog: `CHANGELOG.md`

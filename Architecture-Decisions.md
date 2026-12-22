@@ -19,3 +19,7 @@ Each decision lives as an ADR in `docs/adr/`. An ADR records the context and the
 | 0013 | Exploded axonometric is a projection grammar | [0013-exploded-axonometric.md](https://github.com/sriinnu/inkline/blob/main/docs/adr/0013-exploded-axonometric.md) |
 | 0014 | Axonometric plan is a site and floor grammar | [0014-axonometric-plan.md](https://github.com/sriinnu/inkline/blob/main/docs/adr/0014-axonometric-plan.md) |
 | 0015 | Type selection is routed through a curated catalog | [0015-type-routing-catalog.md](https://github.com/sriinnu/inkline/blob/main/docs/adr/0015-type-routing-catalog.md) |
+| 0016 | Service blueprint is a visibility grammar | [0016-service-blueprint.md](https://github.com/sriinnu/inkline/blob/main/docs/adr/0016-service-blueprint.md) |
+| 0017 | Section is a to-scale datum grammar | [0017-section.md](https://github.com/sriinnu/inkline/blob/main/docs/adr/0017-section.md) |
+| 0018 | Twelve types for traces, risk, systems and plants | [0018-twelve-types.md](https://github.com/sriinnu/inkline/blob/main/docs/adr/0018-twelve-types.md) |
+| 0019 | Threads, a primitive for flows that were counted | [0019-threads.md](https://github.com/sriinnu/inkline/blob/main/docs/adr/0019-threads.md) |

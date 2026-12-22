@@ -1,6 +1,6 @@
 # Diagram types
 
-Inkline has 46 visual types. Ask for one in plain language and the skill routes to it, so you rarely need the type name. This page follows `skills/inkline/references/catalog.json`, the file the router reads. For thumbnails only, see the [Gallery](Gallery).
+Inkline has 58 visual types. Ask for one in plain language and the skill routes to it, so you rarely need the type name. This page follows `skills/inkline/references/catalog.json`, the file the router reads. For thumbnails only, see the [Gallery](Gallery).
 
 | Type | Id | Use it when |
 |---|---|---|
@@ -50,6 +50,18 @@ Inkline has 46 visual types. Ask for one in plain language and the skill routes 
 | [UML class](#uml-class) | `uml-class` | Classes with operations, inheritance, composition |
 | [Story map](#story-map) | `story-map` | Narrative backbone sliced into releases, with the cut line |
 | [Database schema](#database-schema) | `db-schema` | Physical tables: SQL types, constraints, indexes, column-level FKs |
+| [Trace waterfall](#trace-waterfall) | `trace` | One request or agent run as nested spans on a clock, with the critical path |
+| [Event model](#event-model) | `event-model` | Screens, commands, events and views on one left-to-right strip |
+| [Bowtie](#bowtie) | `bowtie` | One unwanted event with its threats, barriers and consequences |
+| [Distribution](#distribution) | `distribution` | How one measured value is spread: histogram, percentiles, tail |
+| [Causal loop](#causal-loop) | `causal-loop` | Variables with signed links that close into reinforcing and balancing loops |
+| [Flame graph](#flame-graph) | `flame` | Nested cost added up: each box as wide as its share |
+| [Schematic map](#schematic-map) | `schematic-map` | Regions, sites and routes, when place matters and distance does not |
+| [Value stream map](#value-stream-map) | `value-stream` | Work time and waiting time for each step, with the lead time |
+| [P&ID](#pid) | `pid` | Pipes, vessels, valves, instruments and control loops with tags |
+| [Electrical single-line](#electrical-single-line) | `single-line` | Grid, transformer, busbar and feeders with breakers and ratings |
+| [Fan chart](#fan-chart) | `fan-chart` | A forecast with widening uncertainty bands, or a futures cone |
+| [Quantum circuit](#quantum-circuit) | `quantum-circuit` | Qubits as wires, gates in time order, measurement and corrections |
 
 ## Architecture
 
@@ -90,6 +102,16 @@ Reference: [`type-it-state.md`](https://github.com/sriinnu/inkline/blob/main/ski
 Ask with words like *flowchart*, *flow chart*, *decision*, *if else*, *branching*, *algorithm*.
 
 Reference: [`type-flowchart.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-flowchart.md) · Example: [`example-flowchart.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-flowchart.html)
+
+### Counted flowchart
+
+When the items were counted, one line is one real item and slim posts replace the boxes. You can count how many go each way.
+
+<img src="images/flowchart-threads.png" width="720" alt="Counted flowchart example: 32 requests, 4 of which need a manager">
+
+Ask with words like *draw one line for each request*. Value stream map and Bowtie are drawn the same way.
+
+Reference: [`primitive-threads.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/primitive-threads.md) · Example: [`example-flowchart-threads.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-flowchart-threads.html)
 
 ## Sequence
 
@@ -510,3 +532,123 @@ Reference: [`type-story-map.md`](https://github.com/sriinnu/inkline/blob/main/sk
 Ask with words like *database schema*, *db schema*, *tables*, *sql schema*, *columns*, *foreign keys*.
 
 Reference: [`type-db-schema.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-db-schema.md) · Example: [`example-db-schema.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-db-schema.html)
+
+## Trace waterfall
+
+`trace`: One request or agent run as nested spans on a clock, with the critical path.
+
+<img src="images/trace.png" width="720" alt="Trace waterfall example">
+
+Ask with words like *trace*, *distributed trace*, *trace waterfall*, *spans*, *slow request*, *critical path of a request*.
+
+Reference: [`type-trace.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-trace.md) · Example: [`example-trace.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-trace.html)
+
+## Event model
+
+`event-model`: Screens, commands, events and views on one left-to-right strip.
+
+<img src="images/event-model.png" width="720" alt="Event model example">
+
+Ask with words like *event model*, *event modeling*, *event modelling*, *event storming*, *event sourcing*, *event sourced*.
+
+Reference: [`type-event-model.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-event-model.md) · Example: [`example-event-model.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-event-model.html)
+
+## Bowtie
+
+`bowtie`: One unwanted event with its threats, barriers and consequences.
+
+<img src="images/bowtie.png" width="720" alt="Bowtie example">
+
+Ask with words like *bowtie*, *bow tie*, *bow-tie*, *top event*, *threats and consequences*, *preventive barriers*.
+
+Reference: [`type-bowtie.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-bowtie.md) · Example: [`example-bowtie.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-bowtie.html)
+
+## Distribution
+
+`distribution`: How one measured value is spread: histogram, percentiles, tail.
+
+<img src="images/distribution.png" width="720" alt="Distribution example">
+
+Ask with words like *distribution of*, *histogram*, *percentiles*, *p95*, *p99*, *long tail*.
+
+Reference: [`type-distribution.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-distribution.md) · Example: [`example-distribution.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-distribution.html)
+
+## Causal loop
+
+`causal-loop`: Variables with signed links that close into reinforcing and balancing loops.
+
+<img src="images/causal-loop.png" width="720" alt="Causal loop example">
+
+Ask with words like *causal loop*, *causal loop diagram*, *feedback loops*, *reinforcing loop*, *balancing loop*, *stock and flow*.
+
+Reference: [`type-causal-loop.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-causal-loop.md) · Example: [`example-causal-loop.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-causal-loop.html)
+
+## Flame graph
+
+`flame`: Nested cost added up: each box as wide as its share.
+
+<img src="images/flame.png" width="720" alt="Flame graph example">
+
+Ask with words like *flame graph*, *flamegraph*, *icicle*, *profiler*, *cpu profile*, *performance profile*.
+
+Reference: [`type-flame.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-flame.md) · Example: [`example-flame.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-flame.html)
+
+## Schematic map
+
+`schematic-map`: Regions, sites and routes, when place matters and distance does not.
+
+<img src="images/schematic-map.png" width="720" alt="Schematic map example">
+
+Ask with words like *schematic map*, *metro map*, *tube map*, *subway map*, *data residency*, *cloud regions*.
+
+Reference: [`type-schematic-map.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-schematic-map.md) · Example: [`example-schematic-map.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-schematic-map.html)
+
+## Value stream map
+
+`value-stream`: Work time and waiting time for each step, with the lead time.
+
+<img src="images/value-stream.png" width="720" alt="Value stream map example">
+
+Ask with words like *value stream*, *value stream map*, *value stream mapping*, *vsm*, *lead time*, *waiting time*.
+
+Reference: [`type-value-stream.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-value-stream.md) · Example: [`example-value-stream.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-value-stream.html)
+
+## P&ID
+
+`pid`: Pipes, vessels, valves, instruments and control loops with tags.
+
+<img src="images/pid.png" width="720" alt="P&amp;ID example">
+
+Ask with words like *p&id*, *pid*, *piping and instrumentation*, *piping*, *process plant*, *control loop*.
+
+Reference: [`type-pid.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-pid.md) · Example: [`example-pid.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-pid.html)
+
+## Electrical single-line
+
+`single-line`: Grid, transformer, busbar and feeders with breakers and ratings.
+
+<img src="images/single-line.png" width="720" alt="Electrical single-line example">
+
+Ask with words like *single-line diagram*, *single line diagram*, *one-line diagram*, *electrical single-line*, *electrical diagram*, *electrical supply*.
+
+Reference: [`type-single-line.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-single-line.md) · Example: [`example-single-line.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-single-line.html)
+
+## Fan chart
+
+`fan-chart`: A forecast with widening uncertainty bands, or a futures cone.
+
+<img src="images/fan-chart.png" width="720" alt="Fan chart example">
+
+Ask with words like *fan chart*, *forecast chart*, *forecast with a range*, *forecast range*, *forecast with uncertainty*, *uncertainty bands*.
+
+Reference: [`type-fan-chart.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-fan-chart.md) · Example: [`example-fan-chart.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-fan-chart.html)
+
+## Quantum circuit
+
+`quantum-circuit`: Qubits as wires, gates in time order, measurement and corrections.
+
+<img src="images/quantum-circuit.png" width="720" alt="Quantum circuit example">
+
+Ask with words like *quantum circuit*, *qubit*, *qubits*, *quantum gates*, *hadamard*, *cnot*.
+
+Reference: [`type-quantum-circuit.md`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/references/type-quantum-circuit.md) · Example: [`example-quantum-circuit.html`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets/example-quantum-circuit.html)

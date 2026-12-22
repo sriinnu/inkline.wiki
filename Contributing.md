@@ -20,7 +20,7 @@ Routing accuracy is measured on frozen request sets in `scripts/fixtures/`. `pic
 - **Edit the catalog, then rebuild.** Change keywords in `skills/inkline/references/catalog.json`, then run `python scripts/build-catalog.py`. The generated `catalog.md` must stay in sync (the `--check` above fails otherwise).
 - **SKILL.md stays under 40,000 bytes.** It is a router. Move detail into `references/`. Never cut the frontmatter description, because it decides when the skill loads. See [ADR 0004](Architecture-Decisions).
 - **Versions are bumped on main after merge,** never in the pull request itself. See [ADR 0009](Architecture-Decisions).
-- **Adding a visual type** needs a `type-<name>.md` reference, an example HTML file, a catalog entry, and a description update in SKILL.md. Copy an existing type as a starting point.
+- **Adding a visual type** needs a new layout, not only new content. The full list of files is in [`AGENTS.md`](https://github.com/sriinnu/inkline/blob/main/AGENTS.md). A new behaviour on an existing layout is a semantic pattern.
 - **Versions move together.** SKILL.md metadata, both plugin manifests and the newest CHANGELOG release must match; `verify-docs-sync.py` fails otherwise.
 - **Commits are signed.** `main` requires signed commits and blocks force pushes. Don't add co-author trailers.
 
