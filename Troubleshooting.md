@@ -13,5 +13,4 @@ Common problems:
 
 - **New command doesn't show up:** start a new Claude Code session after installing the plugin.
 - **Skill appears twice:** you installed through two routes. Remove one (see [Install](Install)).
-- **Can't clone the repo:** log in with `gh auth login`, since the repo is private.
 - **Signing errors while committing (maintainers):** the SSH signing key needs a touch. Retry and touch the key when prompted.

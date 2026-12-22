@@ -2,6 +2,8 @@
 
 One example of each of the 58 visual types, rendered from the files in [`skills/inkline/assets/`](https://github.com/sriinnu/inkline/blob/main/skills/inkline/assets). Click an image for when to use that type. Every diagram is a self-contained HTML file with inline SVG; these PNGs were exported from them.
 
+The subjects and numbers are made up to show the drawing. No engineer, clinician or auditor has reviewed the specialist ones (P&ID, single-line, bowtie, safety case and similar), so do not build from them.
+
 <table>
 <tr><td align="center" valign="top"><a href="Diagram-Types#architecture"><img src="images/architecture.png" width="260" alt="Architecture example"></a><br><b>Architecture</b></td><td align="center" valign="top"><a href="Diagram-Types#architecture-delta"><img src="images/architecture-delta.png" width="260" alt="Architecture delta example"></a><br><b>Architecture delta</b></td><td align="center" valign="top"><a href="Diagram-Types#it-current-state"><img src="images/it-state.png" width="260" alt="IT current-state example"></a><br><b>IT current-state</b></td></tr>
 <tr><td align="center" valign="top"><a href="Diagram-Types#flowchart"><img src="images/flowchart.png" width="260" alt="Flowchart example"></a><br><b>Flowchart</b></td><td align="center" valign="top"><a href="Diagram-Types#sequence"><img src="images/sequence.png" width="260" alt="Sequence example"></a><br><b>Sequence</b></td><td align="center" valign="top"><a href="Diagram-Types#state-machine"><img src="images/state.png" width="260" alt="State machine example"></a><br><b>State machine</b></td></tr>

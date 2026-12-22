@@ -22,23 +22,24 @@ For example, the architecture diagram on the [Diagram types](Diagram-Types#archi
 <details>
 <summary>Text description</summary>
 
-Architecture diagram showing reader requests moving through Cloudflare to an Astro origin, MDX bundle, and content CMS.
+A street parcel locker keeps the day's codes on its own panel and syncs with the cloud service each morning. The courier's phone, bookings, door events and text messages go through the cloud.
 
 **Groups**
 
-- CONTENT: MDX Bundle, Content CMS
+- ON THE STREET: Locker panel, Courier phone
+- OUR CLOUD: Bookings, Locker service, Door events
 
 **Ungrouped**
 
-- Reader, Cloudflare, Astro Origin
+- Text sender
 
 **Connections**
 
-- Reader → Cloudflare \(HTTPS\)
-- Cloudflare → Reader \(RESP\)
-- Cloudflare → Astro Origin \(SSR\)
-- Astro Origin → MDX Bundle \(READ MDX\)
-- Astro Origin → Content CMS \(QUERY\)
+- Locker service → Locker panel \(MQTT\)
+- Locker service → Bookings \(SQL\)
+- Locker service → Door events \(EVENT\)
+- Courier phone → Locker service \(HTTPS\)
+- Door events → Text sender \(TEXT\)
 
 </details>
 ```

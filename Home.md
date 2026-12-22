@@ -2,9 +2,9 @@
 
 **Inkline draws diagrams in one confident line.** Describe a diagram in plain language and get one self-contained HTML file with inline SVG, in a single editorial house style. Export it to SVG, PNG, PDF, PowerPoint, Mermaid, draw.io or a social carousel.
 
-<img src="images/architecture.png" width="720" alt="Architecture diagram example: reader requests moving through Cloudflare to an Astro origin, MDX bundle and content CMS">
+<img src="images/flowchart-threads.png" width="720" alt="Counted flowchart: 32 requests drawn as 32 lines, of which 19 go to the assistant, 9 to support and 4 to a manager">
 
-Works with Claude Code, Codex, Pi, OpenChamber / OpenCode, ribhu, Kiro, Qwen Code, Cline and every agent that reads `~/.agents/skills`. The repo is private, so you need GitHub access to `sriinnu/inkline`.
+Works with Claude Code, Codex, Pi, OpenChamber / OpenCode, ribhu, Kiro, Qwen Code, Cline and every agent that reads `~/.agents/skills`.
 
 ## Try it
 

@@ -13,10 +13,10 @@ python3 scripts/install.py uninstall pi
 python3 scripts/install.py install --dry-run
 ```
 
-Without a clone (log in with `gh auth login` first, because the repo is private):
+Without a clone:
 
 ```bash
-gh api -H "Accept: application/vnd.github.raw" repos/sriinnu/inkline/contents/scripts/install.py | python3 - install
+curl -fsSL https://raw.githubusercontent.com/sriinnu/inkline/main/scripts/install.py | python3 - install
 ```
 
 It installs each agent through that agent's own route, listed below, so later updates work the normal way. The shared `~/.agents/skills` folder is installed when one of the agents that reads it is found, and skipped when Codex, Pi or OpenCode already has Inkline, because they read it too and would load it twice (`--force` overrides). For ribhu, run `/skills allow inkline` inside ribhu afterwards.

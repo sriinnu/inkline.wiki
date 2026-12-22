@@ -2,7 +2,7 @@
 
 ## Checks
 
-One command runs every check. CI runs the same command on every push and pull request.
+One command runs every check. CI runs the same command on every pull request and every push to `main`.
 
 ```bash
 python scripts/run-all.py            # every verify, test and lint script
